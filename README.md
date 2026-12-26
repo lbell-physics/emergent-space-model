@@ -2,8 +2,7 @@ Emergent Space Model
 Mathematical framework, observational validation dossier, and interactive suite exploring emergent spacetime geometry and continuum dynamics.
 Author: Lisa Ann Bell Morris  (l.bell.physics@gmail.com)
 ORCID:  https://orcid.org/0009-0009-1714-5656
-Zenodo Archive (v1.0): https://doi.org/10.5281/zenodo.25641677 (Published Dec 25, 2026) **Live Interactive Simulations:** https://github.io
-
+Zenodo Archive (v1.0): https://doi.org/10.5281/zenodo.25641677 (Published Dec 25, 2026) **Live Interactive Simulations:** https://lbell-physics.github.io/emergent-space-model/
 Repository Contents
 * Preprint: Full theoretical derivation and analytical framework for Emergent Spacetime Hydrodynamics (v1.0).
 * Emergent Spacetime Hydrodynamics — Master Validation Dossier:Quantitative tests, mathematical consistency checks, and empirical cross-validations.
