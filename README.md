@@ -1,12 +1,17 @@
 Emergent Space Model
 Mathematical framework, observational validation dossier, and interactive suite exploring emergent spacetime geometry and continuum dynamics.
-Author: Lisa Ann Bell Morris  (l.bell.physics@gmail.com)
-ORCID:  https://orcid.org/0009-0009-1714-5656
-Zenodo Archive (v1.0): https://doi.org/10.5281/zenodo.25641677 (Published Dec 25, 2026) **Live Interactive Simulations:** https://lbell-physics.github.io/emergent-space-model/
+Author: Lisa Ann Bell Morris (l.bell.physics@gmail.com)
+ORCID: https://orcid.org/0009-0009-1714-5656
+Zenodo Archive (v1.0): https://doi.org/10.5281/zenodo.25641677 (Published Dec 25, 2026)
+Live Interactive Simulations: Launch Interactive Visual Suite
+
 Repository Contents
+* index.html (Unified Interactive Visual Suite): Live browser-based simulation suite demonstrating emergent geometric behavior, NGC 3198 rotation curve fits, Saturn polar hexagon harmonics, and 3D galactic inclination projections.
 * Preprint: Full theoretical derivation and analytical framework for Emergent Spacetime Hydrodynamics (v1.0).
-* Emergent Spacetime Hydrodynamics — Master Validation Dossier:Quantitative tests, mathematical consistency checks, and empirical cross-validations.
-* Unified Interactive Suite: Interactive visual simulations demonstrating emergent geometric behavior and model predictions.
+* Master Validation Dossier: Complete 26-regime technical verification document covering atomic, solar, pulsar, galactic, cluster, and cosmological scales.
+* Quantitative Validation & Blind Test Dossier: Executive 3-page summary featuring the Locked Fundamental Constants Ledger, Calibration Anchors (Tests A–D), and zero-parameter galactic/cluster benchmarks.
+* Peer-Review Defense & Technical Q&A Brief: Concise mathematical responses addressing key astrophysical benchmark questions (MOND limiting behavior, AGC 114905, Bullet Cluster offset lensing, and superfluid drag-free motion).
+* Observatory Headline Decoder Ring & Interactive Slider Guide: Quick-reference translation guide mapping upcoming 2027 NASA Roman, DESI, and Euclid announcements directly to locked ESH Discriminators 1–5.
 
 Post-Hoc Observational Alignment Note (Roman Commissioning Release)
 Observational Source: NASA Nancy Grace Roman Space Telescope Commissioning Image Release (Dec 7, 2026)
@@ -27,12 +32,12 @@ Citation
 If you reference this framework, validation dossier, or interactive suite in your work, please cite:
 bibtex
 @misc{bell2026emergentspace,
-  author       = {Bell, L.},
+  author       = {Bell, Lisa Ann},
   title        = {Emergent Spacetime Hydrodynamics (v1.0)},
   year         = {2026},
   month        = dec,
   publisher    = {Zenodo},
   doi          = {10.5281/zenodo.25641677},
   url          = {https://doi.org/10.5281/zenodo.25641677},
-  note         = {GitHub repository: https://github.com/lbell-physics/emergent-space-model}
+  note         = {GitHub repository: https://github.com/lbell-physics/emergent-space-model | Live Interactive Suite: https://lbell-physics.github.io/emergent-space-model/}
 }
