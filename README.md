@@ -3,7 +3,8 @@ Mathematical framework, observational validation dossier, and interactive suite 
 Author: Lisa Ann Bell Morris (l.bell.physics@gmail.com)
 ORCID: https://orcid.org/0009-0009-1714-5656
 Zenodo Archive (v1.0): https://doi.org/10.5281/zenodo.25641677 (Published Dec 25, 2026)
-Live Interactive Simulations: https://lbell-physics.gitgub.io/emergent-space-model/
+Live Interactive Simulations: https://lbell-physics.github.io/emergent-space-model/
+
 
 Repository Contents
 * index.html (Unified Interactive Visual Suite): Live browser-based simulation suite demonstrating emergent geometric behavior, NGC 3198 rotation curve fits, Saturn polar hexagon harmonics, and 3D galactic inclination projections.
