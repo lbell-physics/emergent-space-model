@@ -1,7 +1,7 @@
 Emergent Space Model
 Mathematical framework, observational validation dossier, and interactive suite exploring emergent spacetime geometry and continuum dynamics.
 Author: L. Bell (l.bell.physics@gmail.com)
-ORCID: https://0009-0009-1714-5656
+ORCID: https://orcid.org/0009-0009-1714-5656
 
 Repository Contents
 	•	Preprint: Full theoretical derivation and analytical framework for the Emergent Space model.
